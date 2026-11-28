@@ -1,0 +1,5 @@
+Model,Test_RMSE_MPa,Test_MAE_MPa,Test_R2
+B0_raw,9.797,7.745,0.628
+B1_log_age,6.627,5.306,0.83
+M1_compact,6.858,5.482,0.817
+M2_detailed,6.551,5.224,0.833

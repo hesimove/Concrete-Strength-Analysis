@@ -1,0 +1,9 @@
+Ingredient,Group,Model,N,Mean_residual,RMSE_MPa
+slag_fraction,Absent,M1_compact,373,0.1595508621240488,6.560736844746522
+slag_fraction,Absent,M2_detailed,373,-0.2983061669633302,6.208976684923192
+slag_fraction,Present,M1_compact,451,-0.12086108924357916,8.390432212507793
+slag_fraction,Present,M2_detailed,451,0.22949243418227733,8.065170653517022
+fly_ash_fraction,Absent,M1_compact,461,0.9717407251251544,8.255427150653176
+fly_ash_fraction,Absent,M2_detailed,461,-0.2967470592752883,7.983298760940488
+fly_ash_fraction,Present,M1_compact,363,-1.2202984957555925,6.718901285452125
+fly_ash_fraction,Present,M2_detailed,363,0.3554635864043878,6.284116954526523
